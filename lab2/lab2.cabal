@@ -1,0 +1,15 @@
+cabal-version:      2.4
+name:               lab2
+version:            0.1.0.0
+synopsis:           Паралельний пошук найкоротшого шляху у зваженому графі на n потоках
+build-type:         Simple
+
+executable lab2
+    main-is:          Main.hs
+    other-modules:    Graph, ShortestPath
+    hs-source-dirs:   src
+    build-depends:    base >=4 && <5
+                    , array
+                    , containers
+    default-language: Haskell2010
+    ghc-options:      -Wall -O2 -threaded -rtsopts "-with-rtsopts=-N"
